@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    color: rgb(189, 184, 177);
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 30px;
+    padding-right: 40px;
+}
+
+ul li a{
+    text-decoration: none;
+    list-style: none;
+    align-items: center;
+    color: aliceblue;
+    gap: 20px;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.card{
+    background-color: bisque;
+}

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../js/script.js">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <nav style="height: 80px; width: 100%; background-color: rgb(69, 62, 62);">
+        <img src="../images/cyberknight.jpg" alt="logo" style="border-radius: 50%; height: 65px;">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./portfolio.html">Portfolio</a></li>
+            <li><a href="./services.html">Services</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="banner11" style="height: 200px; width: 100%; background-color: rgb(81, 76, 76); display: flex; justify-content: center; align-items: center; font-size: 90px;">
+        <p style="color: aliceblue;">About</p>
+    </section>
+
+    <section class="aboutme1"
+        style="height: 600px; width: 100%; justify-content: space-around; align-items: center; display: flex;">
+
+        <div style="width: 40%;">
+            <img src="../images/My Picture.png" alt="developer" style="height: 400px; border-radius: 50%;">
+        </div>
+
+        <div style="width: 40%;">
+            <h2 style="font-weight: 100;">About me</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque vero quisquam, voluptates nisi quidem
+                necessitatibus possimus, dolores labore doloribus optio, quas error assumenda. Deleniti nam atque
+                architecto delectus aliquid, quia molestias deserunt consequatur veniam voluptates corporis beatae in ab
+                amet debitis, aut animi tenetur provident autem quod, qui soluta enim.</p>
+        </div>
+
+    </section>
+
+    <br>
+    <br>
+
+    <center>
+        <h2>Skills</h2>
+    </center>
+
+    <br>
+    <br>
+
+
+    <section class="servicelist1" style="height: 400px; width: 100%; display: flex; justify-content: space-around;">
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <center><i style="font-size: 50px;" class="bi bi-filetype-html"></i></center>
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <center><i style="font-size: 50px;" class="bi bi-filetype-css"></i></center>
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <center><i style="font-size: 50px;" class="bi bi-filetype-js"></i></center>
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <center><h2>Existing Clients</h2></center>
+    <br>
+
+    <section class="servicelist1" style="height: 400px; width: 100%; display: flex; justify-content: space-around;">
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqxznZKH-vklCsE5UwT9xARER9jxoTHnqap1c-1lmDoJOXZLXFPhNqfJQ&s=10" alt="">
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <img src="https://png.pngtree.com/png-vector/20230904/ourmid/pngtree-happy-human-white-face-png-image_9207131.png" alt="">
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+        <div class="card" style="width: 18rem; height: 12rem;">
+            <img src="https://img.magnific.com/free-photo/emotions-people-concept-headshot-serious-looking-handsome-man-with-beard-looking-confident-determined_1258-26730.jpg?semt=ais_hybrid&w=740&q=80" alt="">
+            <div class="card-body">
+                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the
+                    card’s content.</p>
+            </div>
+        </div>
+
+    </section>
+
+<footer class="bg-dark text-light py-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <h5>MD Habibur Rahman SAikat</h5>
+          <p class="mb-0">&copy; 2026. All rights reserved.</p>
+        </div>
+        <div id="datetime" class="col-md-4 text-center"></div>
+        <script>
+          function updateDateTime() {
+            const now = new Date();
+            const options = {
+              weekday: 'short',
+              year: 'numeric',
+              month: 'short',
+              day: 'numeric',
+              hour: '2-digit',
+              minute: '2-digit',
+              second: '2-digit',
+              hour12: true
+            };
+            document.getElementById('datetime').textContent = now.toLocaleString('en-US', options);
+          }
+
+          setInterval(updateDateTime, 1000);
+          updateDateTime();
+        </script>
+        <div class="col-md-4 text-md-end">
+          <a href="#" class="text-light me-3"><i class="bi bi-linkedin fs-4"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-github fs-4"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-twitter fs-4"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
